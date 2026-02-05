@@ -1,0 +1,37 @@
+MCP Server (Model Context Protocol) :
+
+-> MCP Server jo hai wo hmme generally 3 chije deta h 
+
+1>resourse
+2> Tools
+3> prompts
+
+-> getting the additional data to the ai to perform the any taks
+
+-> now the tools is used top performany tas in the applications
+
+for exanmple : add an item in a add to cart list or any other type of work
+
+-> There are three types of MCP server 
+
+1> STDIO (standar input output) : this server is used when the server are getting run in same machine
+
+2> Streamable http : this server is used when serve ris running on another device and getting connet with that server using the internet
+
+3> older SSE
+
+-> to create MCP server install an packages
+
+1> npm install @modelcontextprotocol/sdk
+2> npm i zod
+
+-> zod : define the type of variable and validate it
+
+-> transpot is defined as how our mcp server will get connet with the client
+
+-> StdioServerTransport : it is used to communicate with the MCP server and client server which was running the same machine
+
+-> listTools : this method will list all the tools which are registered on server
+
+
+To read the complete documentation : https://github.com/modelcontextprotocol/typescript-sdk?tab=readme-ov-file#installation
